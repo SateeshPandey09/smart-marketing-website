@@ -1,1 +1,1 @@
-# smart/marketing/
+# smart marketing 
